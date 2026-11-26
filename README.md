@@ -1,2 +1,0 @@
-# paginapersonal
-Log. Programación
